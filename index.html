@@ -80,7 +80,7 @@ section h2{font-size:clamp(32px,9vw,52px) !important;overflow-wrap:break-word}
 .hero-in3{animation:heroIn .9s .3s cubic-bezier(.2,.7,.2,1) both}
 @media (prefers-reduced-motion: reduce){.reveal{opacity:1!important;translate:none!important;scale:none!important;transition:none!important}..hero-in,.hero-in2,.hero-in3,#top .ph{animation:none !important}.card:hover,.dark-card:hover,.ph:hover,.btn:hover{transform:none}}
 
-.reveal{opacity:0;translate:0 44px;scale:.97;transition:opacity .9s cubic-bezier(.2,.7,.2,1),translate .9s cubic-bezier(.2,.7,.2,1),scale .9s cubic-bezier(.2,.7,.2,1),transform .3s,box-shadow .3s,border-color .3s,filter .4s}
+.reveal{opacity:0;translate:0 36px;scale:.97;transition:opacity .7s cubic-bezier(.2,.7,.2,1),translate .7s cubic-bezier(.2,.7,.2,1),scale .7s cubic-bezier(.2,.7,.2,1),transform .3s,box-shadow .3s,border-color .3s,filter .4s}
 .reveal.in{opacity:1;translate:0 0;scale:1}
 .pane{display:none}.pane.on{display:block}
 html{scroll-behavior:smooth}
@@ -1079,8 +1079,8 @@ html{scroll-behavior:smooth}
   var sel='.card,.dark-card,.ph,.row';
   document.querySelectorAll(sel+',section h2,.rv').forEach(function(e){if(e.closest('#top'))return;e.classList.add('reveal');
     var sib=Array.prototype.filter.call(e.parentNode.children,function(x){return x.matches(sel)});
-    var i=Math.min(sib.indexOf(e),6);if(i>0){var d=i*90+'ms';e.style.transitionDelay=[d,d,d,'0s','0s','0s','0s'].join(', ')}});
-  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -12% 0px',threshold:0.08});
+    var i=Math.min(sib.indexOf(e),6);if(i>0){var d=i*70+'ms';e.style.transitionDelay=[d,d,d,'0s','0s','0s','0s'].join(', ')}});
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px 6% 0px',threshold:0});
   document.querySelectorAll('.reveal').forEach(function(e){io.observe(e)});
 })();
 </script>
