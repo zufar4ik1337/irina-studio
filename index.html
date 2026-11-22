@@ -72,6 +72,8 @@ section h2{font-size:clamp(32px,9vw,52px) !important;overflow-wrap:break-word}
 .gallery > .ph:nth-child(1),.gallery > .ph:nth-child(2){grid-row:span 2 !important}
 .gallery > a{grid-column:1 / -1 !important}
 .fab{right:14px !important;bottom:14px !important;width:54px !important;height:54px !important}
+.fab-book{left:14px !important;right:80px !important;width:auto !important;justify-content:center;height:54px !important}
+footer{padding-bottom:96px !important}
 }
 @keyframes rise{from{opacity:0;translate:0 48px;scale:.97}to{opacity:1;translate:0 0;scale:1}}
 @keyframes heroIn{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
@@ -1060,6 +1062,10 @@ html{scroll-behavior:smooth}
 <span style="max-width: 880px; margin: 8px auto 0; font-size: 11px; line-height: 1.6; color: #9A7C87">Информация на сайте носит справочный характер и не является публичной офертой, определяемой положениями ч. 2 ст. 437 Гражданского кодекса Российской Федерации. Цены указаны для ознакомления: точная стоимость услуги определяется при онлайн-записи или после консультации со специалистом. Действующий прейскурант находится в студии.</span>
 </footer>
 
+<a class="fab fab-book" id="to-book" href="https://dikidi.net/511881?p=0.pi" target="_blank" rel="noopener" style="position: fixed; right: 96px; bottom: 24px; z-index: 30; height: 60px; padding: 0 28px; border-radius: 999px; background: #FF2E86; color: #FFFFFF; text-decoration: none; display: flex; align-items: center; gap: 10px; font-family: Montserrat, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; box-sizing: border-box; box-shadow: 0 0 0 1px #FF8CBF, 0 0 22px rgba(255,46,134,0.6)">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
+<span>Записаться</span>
+</a>
 <a class="fab" id="to-nav" href="#nav" aria-label="Наверх, к навигации" style="position: fixed; right: 24px; bottom: 24px; z-index: 30; width: 60px; height: 60px; border-radius: 50%; background: #2B1620; color: #FFFFFF; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; box-shadow: 0 0 0 1px rgba(255,92,163,0.6), 0 0 18px rgba(255,46,134,0.5)">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFB3CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
 <span style="font-size: 8px; letter-spacing: 0.12em; text-transform: uppercase; color: #FFB3CF">меню</span>
@@ -1072,8 +1078,10 @@ html{scroll-behavior:smooth}
   function show(k){tabs.forEach(function(t){var on=t.dataset.cat===k;t.classList.toggle('on',on);t.setAttribute('aria-pressed',on)});
     panes.forEach(function(p){var on=p.dataset.pane===k;p.classList.toggle('on',on);if(on){note.innerHTML=p.querySelector('.note-holder').innerHTML;p.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')})}})}
   tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.cat)})});show(tabs[0].dataset.cat);
-  var fab=document.getElementById('to-nav'),nav=document.getElementById('nav');
-  function onScroll(){fab.classList.toggle('show',nav.getBoundingClientRect().bottom<0)}
+  var fab=document.getElementById('to-nav'),nav=document.getElementById('nav'),bk=document.getElementById('to-book'),top=document.getElementById('top'),ct=document.getElementById('contacts');
+  function onScroll(){fab.classList.toggle('show',nav.getBoundingClientRect().bottom<0);
+    var r=ct.getBoundingClientRect(),inC=r.top<innerHeight*0.6&&r.bottom>innerHeight*0.4;
+    bk.classList.toggle('show',top.getBoundingClientRect().bottom<0&&!inC)}
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
   if(!('IntersectionObserver' in window))return;
   var sel='.card,.dark-card,.ph,.row';
