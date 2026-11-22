@@ -45,6 +45,34 @@ section[id]{scroll-margin-top:96px}
 .navtile:hover .ttl{color:#B0245E}
 .fab{transition:box-shadow .25s,transform .25s,opacity .3s}
 .fab:hover{transform:translateY(-3px);box-shadow:0 0 0 1px #FF5CA3,0 0 22px rgba(255,46,134,.8),0 0 48px rgba(255,46,134,.45)}
+@media (max-width: 760px){
+.topnav{display:none !important}
+header > div{padding:10px 16px !important}
+section{padding-left:16px !important;padding-right:16px !important}
+section h2{font-size:clamp(32px,9vw,52px) !important;overflow-wrap:break-word}
+.hero-h1{font-size:clamp(42px,12.5vw,64px) !important;line-height:1 !important}
+#top{padding-top:28px !important;gap:28px !important}
+.hero-media{min-height:0 !important;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end}
+.hero-big{position:static !important;width:100% !important;grid-column:1 / -1;aspect-ratio:4 / 5 !important;border-radius:160px 160px 24px 24px !important}
+.hero-small{position:static !important;width:100% !important;border-width:0 !important;aspect-ratio:1 / 1 !important}
+.hero-promo{position:static !important;padding:16px !important;border-radius:20px !important}
+.hero-promo .neon{font-size:40px !important}
+.box{padding:32px 20px !important;border-radius:28px !important}
+.box h2{font-size:clamp(34px,10vw,48px) !important}
+.dark-card span[style*="font-size: 30px"],.card span[style*="font-size: 32px"],.card span[style*="font-size: 30px"]{font-size:26px !important}
+.facts{grid-template-columns:1fr 1fr !important;gap:10px !important}
+.facts .card{padding:14px !important}
+.facts .card span:first-child{font-size:19px !important;overflow-wrap:anywhere}
+.navgrid{grid-template-columns:1fr 1fr !important;gap:8px !important}
+.navgrid .navtile{padding:12px 12px !important;min-height:64px !important;border-radius:16px !important}
+.navgrid .ttl{font-size:19px !important}
+.navgrid .arr{display:none}
+.gallery{grid-template-columns:1fr 1fr !important;grid-auto-rows:190px !important;gap:10px !important}
+.gallery > *{grid-column:auto !important;grid-row:auto !important}
+.gallery > .ph:nth-child(1),.gallery > .ph:nth-child(2){grid-row:span 2 !important}
+.gallery > a{grid-column:1 / -1 !important}
+.fab{right:14px !important;bottom:14px !important;width:54px !important;height:54px !important}
+}
 @keyframes rise{from{opacity:0;translate:0 48px;scale:.97}to{opacity:1;translate:0 0;scale:1}}
 @keyframes heroIn{from{opacity:0;translate:0 28px}to{opacity:1;translate:0 0}}
 .hero-in{animation:heroIn .9s cubic-bezier(.2,.7,.2,1) both}
@@ -76,7 +104,7 @@ html{scroll-behavior:smooth}
 <span style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 26px; letter-spacing: 0.01em">Ирина Янченкова</span>
 <span style="font-size: 10px; letter-spacing: 0.32em; text-transform: uppercase; color: #8A6170; margin-top: 4px">beauty studio</span>
 </a>
-<nav class="nav" style="display: flex; flex-wrap: wrap; gap: 26px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase">
+<nav class="nav topnav" style="display: flex; flex-wrap: wrap; gap: 26px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase">
 <a href="#services" style="text-decoration: none; color: #2B1620">Услуги</a>
 <a href="#prices" style="text-decoration: none; color: #2B1620">Цены</a>
 <a href="#tech" style="text-decoration: none; color: #2B1620">Технологии</a>
@@ -96,7 +124,7 @@ html{scroll-behavior:smooth}
 <span style="background: #FFFFFF; border: 1px solid #F3C6D6; border-radius: 999px; padding: 8px 16px; font-size: 13px; font-weight: 600">DIKIDI Awards ’25</span>
 <span style="background: #FFFFFF; border: 1px solid #F3C6D6; border-radius: 999px; padding: 8px 16px; font-size: 13px; font-weight: 600">м. Академическая · ТЦ «Торговый Двор»</span>
 </div>
-<h1 class="hero-in" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 88px; line-height: 0.95; letter-spacing: -0.01em">Гладкая кожа<br><span style="font-style: italic; color: #B0245E">без компромиссов</span></h1>
+<h1 class="hero-in hero-h1" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 88px; line-height: 0.95; letter-spacing: -0.01em">Гладкая кожа<br><span style="font-style: italic; color: #B0245E">без компромиссов</span></h1>
 <p class="hero-in2" style="margin: 0; font-size: 17px; line-height: 1.7; color: #5C3A47; max-width: 540px">Лазерная эпиляция на диодном лазере evolution от Prof Beauty, электроэпиляция, шугаринг и воск премиум-класса, косметология, брови и массаж — в одной студии.</p>
 <div style="display: flex; align-items: center; gap: 14px"><span style="width: 40px; height: 1px; background: #B0245E"></span><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: #5C3A47">Ирина Янченкова — основатель студии, электролог и преподаватель депиляции</span></div>
 <div class="hero-in3" style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
@@ -104,10 +132,10 @@ html{scroll-behavior:smooth}
 <a class="ghost" href="#prices" style="color: #2B1620; text-decoration: none; font-weight: 600; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; padding: 18px 28px; border-radius: 999px; border: 1.5px solid #2B1620; min-height: 56px; box-sizing: border-box; display: inline-flex; align-items: center">Смотреть цены</a>
 </div>
 </div>
-<div style="flex: 1 1 440px; min-width: 0; position: relative; min-height: 620px">
-<img class="ph" src="img/irina.jpg" alt="Ирина Янченкова, основатель студии" style="position: absolute; top: 0; right: 0; width: 72%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; border-radius: 240px 240px 28px 28px; display: block">
-<img class="ph" src="img/irina_orange.jpg" alt="Ирина Янченкова в кабинете студии" style="position: absolute; bottom: 0; left: 0; width: 42%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 28px; border: 6px solid #FFFFFF; display: block">
-<div style="position: absolute; bottom: 24px; right: 0; background: #2B1620; color: #FFFFFF; border-radius: 24px; padding: 20px 24px; display: flex; flex-direction: column; gap: 4px; box-shadow: 0 0 30px rgba(255,46,134,0.45)">
+<div class="hero-media" style="flex: 1 1 440px; min-width: 0; position: relative; min-height: 620px">
+<img class="ph hero-big" src="img/irina.jpg" alt="Ирина Янченкова, основатель студии" style="position: absolute; top: 0; right: 0; width: 72%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; border-radius: 240px 240px 28px 28px; display: block">
+<img class="ph hero-small" src="img/irina_orange.jpg" alt="Ирина Янченкова в кабинете студии" style="position: absolute; bottom: 0; left: 0; width: 42%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 28px; border: 6px solid #FFFFFF; display: block">
+<div class="hero-promo" style="position: absolute; bottom: 24px; right: 0; background: #2B1620; color: #FFFFFF; border-radius: 24px; padding: 20px 24px; display: flex; flex-direction: column; gap: 4px; box-shadow: 0 0 30px rgba(255,46,134,0.45)">
 <span style="font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #FFB3CF">Первый визит</span>
 <span class="neon" style="font-family: 'Cormorant Garamond', serif; font-size: 52px; font-weight: 700; line-height: 1; color: #FFFFFF">−10%</span>
 <span style="font-size: 13px">по промокоду <b style="letter-spacing: 0.14em; color: #FFB3CF">WELCOME</b></span>
@@ -121,7 +149,7 @@ html{scroll-behavior:smooth}
 <span style="font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #B0245E; font-weight: 600">Навигация по сайту</span>
 <span style="font-size: 13px; color: #8A6170">Нажмите, чтобы перейти к разделу</span>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px">
+<div class="navgrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px">
 
 <a class="card navtile" href="#services" style="background: rgba(255,255,255,0.8); border: 1px solid #F3C6D6; border-radius: 22px; padding: 18px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 76px; box-sizing: border-box">
 <span style="display: flex; flex-direction: column; gap: 3px; min-width: 0">
@@ -262,7 +290,7 @@ html{scroll-behavior:smooth}
 </section>
 
 <section id="tech" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 56px 28px">
-<div style="background: #2B1620; color: #FFFFFF; border-radius: 40px; padding: 64px 48px; position: relative; overflow: hidden">
+<div class="box" style="background: #2B1620; color: #FFFFFF; border-radius: 40px; padding: 64px 48px; position: relative; overflow: hidden">
 <div aria-hidden="true" style="position: absolute; top: -120px; right: -80px; width: 460px; height: 460px; border-radius: 50%; background: radial-gradient(circle, rgba(255,46,134,0.4) 0%, rgba(255,46,134,0) 70%)"></div>
 <div style="position: relative; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; margin-bottom: 48px">
 <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
@@ -725,7 +753,7 @@ html{scroll-behavior:smooth}
 <span style="font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #B0245E; font-weight: 600">Основатель</span>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 60px; line-height: 1">Ирина <span style="font-style: italic; color: #B0245E">Янченкова</span></h2>
 <p class="rv" style="margin: 0; font-size: 16px; line-height: 1.75; color: #5C3A47">Электролог и практикующий мастер депиляции с медицинским образованием. Многие клиентки ходят к Ирине годами — начинали с шугаринга, а теперь доверяют ей электро и лазер. «Я в этой жизни люблю всё самое лучшее» — поэтому в студии премиальный лазер, качественные материалы и сильная команда.</p>
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<div class="facts" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
 
 <div class="card" style="background: rgba(255,255,255,0.85); border: 1px solid #F3C6D6; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 4px">
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 700; color: #B0245E">Медобразование</span>
@@ -824,7 +852,7 @@ html{scroll-behavior:smooth}
 <span style="font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #B0245E; font-weight: 600">Атмосфера</span>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 60px; line-height: 1">Студия и <span style="font-style: italic; color: #B0245E">работы</span></h2>
 </div>
-<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 240px; gap: 14px">
+<div class="gallery" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 240px; gap: 14px">
 <img class="ph" src="img/y_neon_proc.jpg" alt="Процедура в кабинете с розовой подсветкой" style="grid-row: span 2; width: 100%; height: 100%; object-fit: cover; border-radius: 24px; display: block">
 <img class="ph" src="img/y_laser_proc.jpg" alt="Лазерная эпиляция ног" style="grid-column: span 2; grid-row: span 2; object-position: center 30%; width: 100%; height: 100%; object-fit: cover; border-radius: 24px; display: block">
 <img class="ph" src="img/neon.jpg" alt="Неоновая надпись «Наслаждайся гладким телом»" style="grid-row: span 2; width: 100%; height: 100%; object-fit: cover; border-radius: 24px; display: block">
@@ -936,7 +964,7 @@ html{scroll-behavior:smooth}
 </section>
 
 <section id="contacts" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 56px 28px 24px">
-<div style="background: #2B1620; color: #FFFFFF; border-radius: 40px; padding: 56px 48px; display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between; position: relative; overflow: hidden; box-shadow: 0 0 0 1px rgba(255,92,163,0.4), 0 0 60px rgba(255,46,134,0.25)">
+<div class="box" style="background: #2B1620; color: #FFFFFF; border-radius: 40px; padding: 56px 48px; display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between; position: relative; overflow: hidden; box-shadow: 0 0 0 1px rgba(255,92,163,0.4), 0 0 60px rgba(255,46,134,0.25)">
 <div aria-hidden="true" style="position: absolute; bottom: -180px; left: -120px; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(255,46,134,0.38) 0%, rgba(255,46,134,0) 70%)"></div>
 <div style="position: relative; flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 64px; line-height: 1">Ждём вас<br><span class="neon" style="font-style: italic">в студии</span></h2>
@@ -958,7 +986,7 @@ html{scroll-behavior:smooth}
 </section>
 
 <section id="academy" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 56px 28px">
-<div style="background: linear-gradient(150deg, #FFFFFF 0%, #FCE3EC 55%, #F7C9DA 100%); border: 1px solid #F3C6D6; border-radius: 40px; padding: 56px 48px; position: relative; overflow: hidden">
+<div class="box" style="background: linear-gradient(150deg, #FFFFFF 0%, #FCE3EC 55%, #F7C9DA 100%); border: 1px solid #F3C6D6; border-radius: 40px; padding: 56px 48px; position: relative; overflow: hidden">
 <div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
 <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 <span style="font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: #B0245E; font-weight: 600">Обучение мастеров</span>
