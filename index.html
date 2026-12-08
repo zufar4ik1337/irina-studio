@@ -40,6 +40,7 @@ a{color:#B0245E}a:hover{color:#FF2E86}
 .neon{text-shadow:0 0 6px rgba(255,255,255,.9),0 0 14px rgba(255,92,163,.9),0 0 32px rgba(255,46,134,.7),0 0 60px rgba(255,46,134,.45)}
 section[id]{scroll-margin-top:96px}
 .navtile{text-decoration:none;color:#2B1620}
+.dir:hover .dir-go{color:#FF2E86 !important;text-shadow:0 0 10px rgba(255,46,134,.6)}
 .navtile .arr{transition:transform .3s,color .3s,text-shadow .3s}
 .navtile:hover .arr{transform:translateX(6px);color:#FF2E86;text-shadow:0 0 10px rgba(255,46,134,.7)}
 .navtile:hover .ttl{color:#B0245E}
@@ -247,47 +248,47 @@ html{scroll-behavior:smooth}
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px">
 
-<div class="card" style="background: rgba(255,255,255,0.78); border: 1px solid #F3C6D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
+<a class="card dir" href="#prices" data-cat="laser" aria-label="Цены: Лазерная эпиляция" style="text-decoration: none; color: #2B1620; cursor: pointer; background: rgba(255,255,255,0.78); border: 1px solid #F3C6D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-style: italic; color: #B0245E">01</span>
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; line-height: 1.05">Лазерная эпиляция</span>
 <span style="font-size: 14px; line-height: 1.65; color: #5C3A47; flex-grow: 1">Премиальный диодный лазер evolution от Prof Beauty. Отдельные зоны, комплексы и абонементы.</span>
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B0245E">от 1 000 ₽</span>
-</div>
+<span style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B0245E">от 1 000 ₽</span><span class="dir-go" style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8A6170">Цены →</span></span>
+</a>
 
-<div class="card" style="background: rgba(255,255,255,0.78); border: 1px solid #F3C6D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
+<a class="card dir" href="#prices" data-cat="electro" aria-label="Цены: Электроэпиляция" style="text-decoration: none; color: #2B1620; cursor: pointer; background: rgba(255,255,255,0.78); border: 1px solid #F3C6D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-style: italic; color: #B0245E">02</span>
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; line-height: 1.05">Электроэпиляция</span>
 <span style="font-size: 14px; line-height: 1.65; color: #5C3A47; flex-grow: 1">Удаление волос на дорогом и качественном оборудовании. Сеансы от 20 минут до 2 часов.</span>
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B0245E">от 1 000 ₽</span>
-</div>
+<span style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B0245E">от 1 000 ₽</span><span class="dir-go" style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8A6170">Цены →</span></span>
+</a>
 
-<div class="card" style="background: rgba(255,255,255,0.78); border: 1px solid #F3C6D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
+<a class="card dir" href="#prices" data-cat="sugar" aria-label="Цены: Шугаринг и воск" style="text-decoration: none; color: #2B1620; cursor: pointer; background: rgba(255,255,255,0.78); border: 1px solid #F3C6D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-style: italic; color: #B0245E">03</span>
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; line-height: 1.05">Шугаринг и воск</span>
 <span style="font-size: 14px; line-height: 1.65; color: #5C3A47; flex-grow: 1">Сахарные пасты премиум-класса, тёплый и плёночный воск, Skin’s. Лицо, тело, бикини.</span>
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B0245E">от 200 ₽</span>
-</div>
+<span style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B0245E">от 200 ₽</span><span class="dir-go" style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8A6170">Цены →</span></span>
+</a>
 
-<div class="card" style="background: rgba(255,255,255,0.78); border: 1px solid #F3C6D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
+<a class="card dir" href="#prices" data-cat="cosmo" aria-label="Цены: Косметология" style="text-decoration: none; color: #2B1620; cursor: pointer; background: rgba(255,255,255,0.78); border: 1px solid #F3C6D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-style: italic; color: #B0245E">04</span>
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; line-height: 1.05">Косметология</span>
 <span style="font-size: 14px; line-height: 1.65; color: #5C3A47; flex-grow: 1">Чистки, пилинги, аминотерапия, карбокситерапия и лазерное омоложение лица и тела.</span>
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B0245E">от 500 ₽</span>
-</div>
+<span style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B0245E">от 500 ₽</span><span class="dir-go" style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8A6170">Цены →</span></span>
+</a>
 
-<div class="card" style="background: rgba(255,255,255,0.78); border: 1px solid #F3C6D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
+<a class="card dir" href="#prices" data-cat="brows" aria-label="Цены: Брови и ресницы" style="text-decoration: none; color: #2B1620; cursor: pointer; background: rgba(255,255,255,0.78); border: 1px solid #F3C6D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-style: italic; color: #B0245E">05</span>
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; line-height: 1.05">Брови и ресницы</span>
 <span style="font-size: 14px; line-height: 1.65; color: #5C3A47; flex-grow: 1">Коррекция, окрашивание, долговременная укладка, ламинирование ресниц.</span>
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B0245E">от 600 ₽</span>
-</div>
+<span style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B0245E">от 600 ₽</span><span class="dir-go" style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8A6170">Цены →</span></span>
+</a>
 
-<div class="card" style="background: rgba(255,255,255,0.78); border: 1px solid #F3C6D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
+<a class="card dir" href="#prices" data-cat="massage" aria-label="Цены: Массаж" style="text-decoration: none; color: #2B1620; cursor: pointer; background: rgba(255,255,255,0.78); border: 1px solid #F3C6D6; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px; min-height: 230px; box-sizing: border-box">
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-style: italic; color: #B0245E">06</span>
 <span style="font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600; line-height: 1.05">Массаж</span>
 <span style="font-size: 14px; line-height: 1.65; color: #5C3A47; flex-grow: 1">LPG, ручной массаж Экладо, вибрационный и сфера-массаж.</span>
-<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B0245E">от 990 ₽</span>
-</div>
+<span style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #B0245E">от 990 ₽</span><span class="dir-go" style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8A6170">Цены →</span></span>
+</a>
 
 </div>
 </section>
@@ -1087,6 +1088,7 @@ html{scroll-behavior:smooth}
   function show(k){tabs.forEach(function(t){var on=t.dataset.cat===k;t.classList.toggle('on',on);t.setAttribute('aria-pressed',on)});
     panes.forEach(function(p){var on=p.dataset.pane===k;p.classList.toggle('on',on);if(on){note.innerHTML=p.querySelector('.note-holder').innerHTML;p.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in')})}})}
   tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.cat)})});show(tabs[0].dataset.cat);
+  document.querySelectorAll('a.dir[data-cat]').forEach(function(a){a.addEventListener('click',function(){show(a.dataset.cat)})});
   var fab=document.getElementById('to-nav'),nav=document.getElementById('nav'),bk=document.getElementById('to-book'),top=document.getElementById('top'),ct=document.getElementById('contacts');
   function onScroll(){fab.classList.toggle('show',nav.getBoundingClientRect().bottom<0);
     var r=ct.getBoundingClientRect(),inC=r.top<innerHeight*0.6&&r.bottom>innerHeight*0.4;
